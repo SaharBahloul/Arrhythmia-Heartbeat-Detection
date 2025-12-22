@@ -104,8 +104,6 @@ Screenshots of the interface are available in the `images/` directory.
 ---
 
 ## ⚙️ Installation & Requirements
-
-```bash
 pip install streamlit torch wfdb numpy matplotlib neurokit2 transformers
 ▶️ How to Run
 bash
@@ -117,7 +115,9 @@ transformer_raw_gan.pth is in the project root
 
 Internet access is available (for PhysioNet loading via wfdb)
 
-📊 Dataset
+---
+
+## 📊 Dataset
 MIT-BIH Arrhythmia Database
 
 Publicly available via PhysioNet
@@ -126,7 +126,9 @@ Expert-annotated ECG recordings with R-peaks and beat labels
 
 Widely used benchmark for arrhythmia research
 
-🚀 Future Work
+---
+
+## 🚀 Future Work
 Tight integration of ECG Transformer outputs with the LLM
 
 Automatic generation of full clinical ECG reports
@@ -141,7 +143,9 @@ Edge deployment for wearable devices
 
 Clinical-grade validation on large patient cohorts
 
-👥 Contributors
+---
+
+## 👥 Contributors
 Achref Elarbi — 50%
 
 Sahar Bahloul — 50%
@@ -164,7 +168,9 @@ Streamlit deployment
 
 Report writing and documentation
 
-📜 License
+---
+
+## 📜 License
 This project is intended for academic and research use only.
 Not approved for clinical or diagnostic use.
 
